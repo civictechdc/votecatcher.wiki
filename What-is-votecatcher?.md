@@ -15,6 +15,4 @@ Automate ballot signature recognition and validation. Put powerful organizing to
 
 - **Frontend**: Next.js 15, React 19, TypeScript, Tailwind CSS
 - **Backend**: Supabase (PostgreSQL, Auth, Storage, Edge Functions)
-- **AI/ML**: OpenAI, Mistral, Gemini API integration
-- **PDF Processing**: PDF.js for client-side PDF handling
-- **UI Components**: Radix UI, Lucide React icons
+- **LLM Integrations**: OpenAI, Gemini API integration
