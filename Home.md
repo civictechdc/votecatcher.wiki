@@ -1,8 +1,6 @@
-Welcome to the votecatcher wiki!
+# Decision Records
 
-Decision Records
-
-2025-09-10 - Project Night at Prefect
+## 2025-09-10 - Project Night at Prefect
 
 - Eugene to migrate FastAPI from BallotInitiative to Votecatcher
 - Andrew to update Next.js app to use FastAPI routes
