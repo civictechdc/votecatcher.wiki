@@ -1,7 +1,3 @@
-Welcome to the votecatcher wiki!
-
-# What is votecatcher?
-
 **Open Source Campaign Infrastructure**
 
 Automate ballot signature recognition and validation. Put powerful organizing tools in the hands of grassroots campaigns. Democracy should be accessible to everyone.
