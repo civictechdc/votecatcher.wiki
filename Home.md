@@ -15,7 +15,7 @@ Automate ballot signature recognition and validation. Put powerful organizing to
 - **Fuzzy Matching**: Advanced name and address matching algorithms
 - **Campaign Management**: Multi-campaign support with user isolation
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend**: Next.js 15, React 19, TypeScript, Tailwind CSS
 - **Backend**: Supabase (PostgreSQL, Auth, Storage, Edge Functions)
