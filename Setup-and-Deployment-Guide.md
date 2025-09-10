@@ -1,4 +1,4 @@
-## 📋 Prerequisites
+# Prerequisites
 
 Before deploying VoteCatcher, ensure you have:
 
@@ -6,7 +6,7 @@ Before deploying VoteCatcher, ensure you have:
 - [Supabase CLI](https://supabase.com/docs/guides/local-development) installed
 - API keys for AI providers (OpenAI, Mistral, or Gemini)
 
-## 🚀 Deployment Guide
+# Deployment Guide
 
 The key objectives of this guide are to:
 
